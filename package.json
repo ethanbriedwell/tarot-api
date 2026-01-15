@@ -1,0 +1,12 @@
+{
+  "name": "tarot-api",
+  "version": "1.0.0",
+  "description": "A simple Node.js + Express API that returns randomly drawn tarot cards.",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/minify.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
