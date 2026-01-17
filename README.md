@@ -14,6 +14,27 @@ This is a simple Node.js + Express API that returns randomly drawn tarot cards w
 
 ---
 
+## 🚀 Performance
+
+For production environments, it is recommended to use the minified data file `tarotdeck.min.json` to reduce file size and improve parsing speed. The original `tarotdeck` file is formatted for readability during development.
+
+### Implementation Example
+
+Here's an example of how you might load the appropriate data file in a Node.js application:
+
+```javascript
+const fs = require('fs');
+
+const isProduction = process.env.NODE_ENV === 'production';
+const dataPath = isProduction ? './tarotdeck.min.json' : './tarotdeck';
+
+const tarotDeck = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
+
+// Your application logic here...
+```
+
+---
+
 ## 📦 Installation
 
 ```bash
