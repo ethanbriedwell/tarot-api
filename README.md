@@ -20,3 +20,36 @@ This is a simple Node.js + Express API that returns randomly drawn tarot cards w
 git clone https://github.com/YOUR_USERNAME/tarot-api.git
 cd tarot-api
 npm install
+```
+
+---
+
+## ⚡ Performance
+
+This repository includes a minified version of the tarot deck data (`tarotdeck.min.json`) and a script to generate it (`minify-data.js`).
+
+Using the minified data file will improve the performance of your application by reducing the amount of data that needs to be read from disk or transferred over the network.
+
+### Using the Minified Data
+
+To use the minified data, update your application code to load `tarotdeck.min.json` instead of `tarotdeck`.
+
+**Example:**
+
+```javascript
+// Before
+const tarotDeck = require('./tarotdeck');
+
+// After
+const tarotDeck = require('./tarotdeck.min.json');
+```
+
+### Updating the Minified Data
+
+If you make changes to the `tarotdeck` data file, you will need to regenerate the minified version. You can do this by running the following command:
+
+```bash
+node minify-data.js
+```
+
+This will update `tarotdeck.min.json` with the latest changes from `tarotdeck`.
