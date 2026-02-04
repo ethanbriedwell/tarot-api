@@ -1,0 +1,18 @@
+{
+  "name": "tarot-api",
+  "version": "1.0.0",
+  "description": "High-performance Tarot Card Draw API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "tarot",
+    "api",
+    "performance",
+    "node"
+  ],
+  "author": "Bolt ⚡",
+  "license": "MIT"
+}
